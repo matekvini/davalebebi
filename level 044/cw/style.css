@@ -1,0 +1,17 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShJSnrJ5cmEu2ATSO1hEJqhubzMOi0hcut9UxNSKlrOg&s=10");
+    background-size: 500px 500px;
+    background-repeat: repeat-y;
+    background-position: center;
+    background-size: cover;
+    height: 1500px;
+    height: 100vh;
+}

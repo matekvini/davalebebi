@@ -1,0 +1,90 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    color: #ffffff;
+    background-color: #11161d;
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPotXBuoMhR2vwCu_520a1pKsX91nHoDOs7f6ePbvIwjbI--yz90i6-Eb3&s=10);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.parent {
+    padding: 40px 20px;
+    text-align: center;
+    background-color: #0d131a;
+    margin-left: 20px;
+    margin-right: 20px;
+    margin-top: 20px;
+    border-radius: 15px;
+}
+
+.parent h1 {
+    margin: 0;
+    font-size: 36px;
+}
+
+.parent p {
+    margin: 10px 0 0;
+    color: #9be7c4;
+}
+
+.parent2 {
+    max-width: 800px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+.about {
+    background-color: #151e28;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-left: 4px solid #2ecc71;
+    border-radius: 15px;
+    text-align: center;
+}
+
+
+.disciplines {
+    text-align: center;
+    padding: 20px;
+    background-color: #0d131a;
+    margin-top: 40px;
+    border-radius: 15px;
+    padding-right: 8px;
+    text-align: center;
+}
+
+.schedule {
+    background-color: #151e28;
+    color: #ffffff;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-left: 4px solid #2ecc71;
+    border-radius: 15px;
+    text-align: center;
+    margin-top: 35px;
+}
+
+.bottom {
+     display: flex;
+     justify-content: center;
+     color: greenyellow;
+     background-color: black;
+     margin-left: 10px;
+     margin-right: 10px;
+     padding-top: 20px;
+     padding-bottom: 20px;
+     margin-top: 212px;
+     border-radius: 12px;
+
+}

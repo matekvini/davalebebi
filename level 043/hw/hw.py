@@ -24,15 +24,15 @@
     # total = time * 0.5
     # return int(total)
 
-3  
+# 3  
 
-    # if n % 2 == 0:
-    #     return True
-    # else:
-    #     return False
+#     # if n % 2 == 0:
+#     #     return True
+#     # else:
+#     #     return False
 
 
-4 
+# 4 
 
     # needed_bullets = dragons * 2
     # if bullets >= needed_bullets:
